@@ -19,6 +19,8 @@ The agent can:
 -  Create titles, meta descriptions, and tags
 -  Produce well-structured, publication-ready blogs
 
+<img width="1917" height="863" alt="image" src="https://github.com/user-attachments/assets/b7d5277d-4e6e-4c73-9fbf-6855968d489d" />
+
 ---
 
 ##  Features
@@ -68,13 +70,6 @@ The agent can:
 
 The user provides a topic or keyword.
 
-Example:
-
-```
-"Future of Artificial Intelligence in Healthcare"
-```
-
----
 
 ### Step 2: Research
 
@@ -89,6 +84,9 @@ Outputs:
 
 ---
 
+<img width="1919" height="863" alt="image" src="https://github.com/user-attachments/assets/b0d12cc9-6b17-4d27-a619-9c147a394874" />
+
+
 ### Step 3: Content Planning
 
 The system builds an article outline including:
@@ -98,6 +96,8 @@ The system builds an article outline including:
 - Subtopics
 - Conclusion
 - FAQs
+
+<img width="1919" height="818" alt="image" src="https://github.com/user-attachments/assets/15db31b8-79a8-4dec-b424-9382fb6c677b" />
 
 ---
 
@@ -109,6 +109,8 @@ The AI generates a complete long-form article with:
 - Logical flow
 - SEO-friendly structure
 - Actionable insights
+
+<img width="1916" height="861" alt="image" src="https://github.com/user-attachments/assets/f0aa7508-5076-4ac8-b201-c32a9e2f7f65" />
 
 ---
 
